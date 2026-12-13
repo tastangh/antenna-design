@@ -1,0 +1,21 @@
+# ANSYS HFSS / Electronics Desktop (AEDT) simulation cache and temporary files
+*.hfssresults/
+*.aedtresults/
+*.lock
+*.tmp
+*.asol
+*.smesh
+*.mesh
+*.bak
+*.auto
+debug_log.*
+Ansoft/
+
+# OS and editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+*.swp
+.vscode/
+.idea/
